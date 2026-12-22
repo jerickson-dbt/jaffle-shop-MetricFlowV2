@@ -1,11 +1,11 @@
 config-version: 2
 
-name: "jaffle_shop"
+name: "metricflow_v2"
 version: "3.0.0"
 require-dbt-version: ">=2.0.0"
 
 dbt-cloud:
-  project-id: 275557 # Put your project id here
+  project-id: 70403104006823 # Put your project id here
 
 profile: default # Put your profile here
 
@@ -22,13 +22,14 @@ clean-targets:
   - "dbt_packages"
 
 seeds:
-  jaffle_shop:
+  metricflow_v2:
+    +database: "{{ env_var('DBT_RAW_DATABASE', 'JERICKSON_PROD') }}"
     +schema: raw
     jaffle-data:
       +enabled: "{{ var('load_source_data', false) }}"
 
 models:
-  jaffle_shop:
+  metricflow_v2:
     staging:
       +materialized: view
     marts:
