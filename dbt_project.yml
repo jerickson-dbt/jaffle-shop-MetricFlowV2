@@ -1,11 +1,11 @@
 config-version: 2
 
-name: "jaffle_shop"
+name: "MetricFlow_v2"
 version: "3.0.0"
 require-dbt-version: ">=2.0.0"
 
 dbt-cloud:
-  project-id: 275557 # Put your project id here
+  project-id: 70403104006823 # Put your project id here
 
 profile: default # Put your profile here
 
